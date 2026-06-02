@@ -1,0 +1,6 @@
+{
+  "name": "Police Sketch Map AI",
+  "description": "Professional tool for law enforcement officers to create court-ready crime scene sketch maps, indexes, and narrative explanations directly from the field.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
